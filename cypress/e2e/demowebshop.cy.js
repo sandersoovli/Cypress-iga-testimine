@@ -80,4 +80,6 @@ describe('Demo Web Shop UI Testid', () => {
         cy.get('.validation-summary-errors').should('be.visible')
           .and('contain', 'No customer account found');
     });
+
+
 });
